@@ -2,6 +2,25 @@ package main
 
 import "testing"
 
+func TestCrossoverStars(t *testing.T) {
+	tests := map[string]int{
+		"Runs Great":             5,
+		"Runs Well":              4,
+		"Limited Functionality":  3,
+		"Installs, Will Not Run": 2,
+		"Will Not Install":       1,
+	}
+	for rating, want := range tests {
+		got, ok := crossoverStars(rating)
+		if !ok || got != want {
+			t.Errorf("crossoverStars(%q) = %d, %v; want %d, true", rating, got, ok, want)
+		}
+	}
+	if _, ok := crossoverStars("Some new label"); ok {
+		t.Error("unknown rating text must not map to stars")
+	}
+}
+
 func TestCompatStatus(t *testing.T) {
 	tests := []struct {
 		stars  int

@@ -11,11 +11,11 @@
       <div>
         <a class="back-link" href="/">{{template "back-arrow"}} Overview</a>
         <h1>{{.ListTitle}}</h1>
-        <p class="list-intro">{{if eq .ListKind "top"}}The most downloaded games on AnkerGames.{{else}}The games getting the most downloads this week.{{end}} Find one to play next.</p>
+        <p class="list-intro">{{if eq .ListKind "top"}}The most downloaded games on AnkerGames, ranked by all-time downloads.{{else}}The games getting the most downloads this week.{{end}}</p>
       </div>
     </div>
     <div class="list-toolbar">
-      <label class="search-field">{{template "search-icon"}}<span class="sr-only">Search games</span><input type="search" id="game-search" placeholder="Search games…" autocomplete="off"></label>
+      <label class="search-field">{{template "search-icon"}}<span class="sr-only">Search games</span><input type="search" id="game-search" placeholder="Search games" autocomplete="off"></label>
       <label class="rating-filter"><span class="sr-only">Filter by CrossOver rating</span><select id="rating-filter"><option value="all">All CrossOver ratings</option><option value="recommended">Runs well or better</option><option value="playable">Some issues</option><option value="issues">Major issues or broken</option><option value="unknown">No rating yet</option></select></label>
     </div>
     <section id="list-results" aria-label="{{.ListTitle}} results">
@@ -35,13 +35,13 @@
             {{template "compat" .Compat}}
           </li>
           {{else}}
-          <li class="empty-row">No saved chart data is available yet.</li>
+          <li class="empty-row">No chart data yet.</li>
           {{end}}
         </ol>
         <div class="filter-empty" hidden><h2>No games found</h2><p>Try another name or a different rating.</p><button type="button" class="btn btn-secondary" data-clear-filters>Clear filters</button></div>
       </article>
     </section>
-    <p class="list-disclaimer">Ratings are for CrossOver on Mac. Select a badge to read the community report.</p>
+    <p class="list-disclaimer">Ratings are for CrossOver on Mac. Select a badge to read its community report.</p>
   </main>
   {{template "footer" .}}
 </body>

@@ -1,0 +1,3085 @@
+{
+ "checkedAt": "2026-12-04T16:58:17.444Z",
+ "top": [
+  {
+   "slug": "forza-horizon-6",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Forza Horizon 6 run on Mac or Linux?"
+  },
+  {
+   "slug": "minecraft",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Minecraft run on Mac or Linux?"
+  },
+  {
+   "slug": "meccha-chameleon",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will MECCHA CHAMELEON run on Mac or Linux?"
+  },
+  {
+   "slug": "red-dead-redemption-2",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Red Dead Redemption 2 on Mac with CrossOver"
+  },
+  {
+   "slug": "grand-theft-auto-san-andreas",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Grand Theft Auto: San Andreas run on Mac or Linux?"
+  },
+  {
+   "slug": "grand-theft-auto-vice-city",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Grand Theft Auto: Vice City run on Mac or Linux?"
+  },
+  {
+   "slug": "god-of-war",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will God of War run on Mac or Linux?"
+  },
+  {
+   "slug": "beamng-drive",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "euro-truck-simulator-2",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Euro Truck Simulator 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "palworld",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Palworld run on Mac or Linux?"
+  },
+  {
+   "slug": "forza-horizon-5",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Forza Horizon 5 run on Mac or Linux?"
+  },
+  {
+   "slug": "marvels-spider-man-2",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Marvel's Spider-Man 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "red-dead-redemption",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Red Dead Redemption run on Mac or Linux?"
+  },
+  {
+   "slug": "far-cry-3",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Far Cry 3 run on Mac or Linux?"
+  },
+  {
+   "slug": "need-for-speed-most-wanted",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Need for Speed: Most Wanted run on Mac or Linux?"
+  },
+  {
+   "slug": "schedule-i",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Schedule I run on Mac or Linux?"
+  },
+  {
+   "slug": "marvel-s-spider-man-remastered",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Marvel’s Spider-Man Remastered run on Mac or Linux?"
+  },
+  {
+   "slug": "fifa-22",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will FIFA 22 run on Mac or Linux?"
+  },
+  {
+   "slug": "resident-evil-4-remake",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "car-for-sale-simulator-2023",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-modern-warfare-2",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Call of Duty: Modern Warfare 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "ghost-of-tsushima",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "resident-evil-2",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Resident Evil 2 Remake (2019) run on Mac or Linux?"
+  },
+  {
+   "slug": "marvel-s-spider-man-miles-morales",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Marvel’s Spider-Man: Miles Morales run on Mac or Linux?"
+  },
+  {
+   "slug": "cyberpunk-2077",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Cyberpunk 2077 run on Mac or Linux?"
+  },
+  {
+   "slug": "elden-ring",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Elden Ring run on Mac or Linux?"
+  },
+  {
+   "slug": "forza-horizon-3",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "among-us",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Among Us run on Mac or Linux?"
+  },
+  {
+   "slug": "sekiro-shadows-die-twice",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Sekiro: Shadows Die Twice run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed-iv-black-flag",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "the-last-of-us-part-i",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "The Last of Us is now playable on Mac with CrossOver!"
+  },
+  {
+   "slug": "call-of-duty-black-ops-ii",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Call of Duty: Black Ops II run on Mac or Linux?"
+  },
+  {
+   "slug": "sleeping-dogs",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Sleeping Dogs run on Mac or Linux?"
+  },
+  {
+   "slug": "naruto-shippuden-ultimate-ninja-storm-4",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 run on Mac or Linux?"
+  },
+  {
+   "slug": "the-amazing-spider-man-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "forza-horizon-4",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Forza Horizon 4 run on Mac or Linux?"
+  },
+  {
+   "slug": "r-e-p-o",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "black-myth-wukong",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Black Myth: Wukong run on Mac or Linux?"
+  },
+  {
+   "slug": "tekken-7",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Tekken 7 run on Mac or Linux?"
+  },
+  {
+   "slug": "peak",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will PEAK run on Mac or Linux?"
+  },
+  {
+   "slug": "hollow-knight",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Hollow Knight run on Mac or Linux?"
+  },
+  {
+   "slug": "god-of-war-ragnarok",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will God of War Ragnarök run on Mac or Linux?"
+  },
+  {
+   "slug": "watch-dogs-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-modern-warfare-4",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-black-ops",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Call of Duty: Black Ops run on Mac or Linux?"
+  },
+  {
+   "slug": "007-first-light",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will 007 First Light run on Mac or Linux?"
+  },
+  {
+   "slug": "hitman-absolution",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Hitman: Absolution run on Mac or Linux?"
+  },
+  {
+   "slug": "freshwomen-season-1",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "tomb-raider",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "assetto-corsa",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Assetto Corsa run on Mac or Linux?"
+  },
+  {
+   "slug": "phasmophobia",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Phasmophobia run on Mac or Linux?"
+  },
+  {
+   "slug": "call-of-duty-modern-warfare-3",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Call of Duty: Modern Warfare 3 run on Mac or Linux?"
+  },
+  {
+   "slug": "resident-evil-requiem",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Resident Evil Requiem run on Mac or Linux?"
+  },
+  {
+   "slug": "hollow-knight-silksong",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Hollow Knight: Silksong run on Mac or Linux?"
+  },
+  {
+   "slug": "uncharted-legacy-of-thieves-collection",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will UNCHARTED™: Legacy of Thieves Collection run on Mac or Linux?"
+  },
+  {
+   "slug": "subnautica-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "how-to-fish",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will How to Fish run on Mac or Linux?"
+  },
+  {
+   "slug": "dragon-ball-sparking-zero",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will DRAGON BALL: Sparking! ZERO run on Mac or Linux?"
+  },
+  {
+   "slug": "grand-theft-auto-san-andreas-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "dispatch",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Dispatch run on Mac or Linux?"
+  },
+  {
+   "slug": "resident-evil-4",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Resident Evil 4 run on Mac or Linux?"
+  },
+  {
+   "slug": "rv-there-yet",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will RV There Yet? run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed-ii",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Assassin's Creed II run on Mac or Linux?"
+  },
+  {
+   "slug": "need-for-speed-hot-pursuit",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Need for Speed: Hot Pursuit run on Mac or Linux?"
+  },
+  {
+   "slug": "farming-simulator-25",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Farming Simulator 25 run on Mac or Linux?"
+  },
+  {
+   "slug": "hitman-3",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will HITMAN World of Assassination run on Mac or Linux?"
+  },
+  {
+   "slug": "wallpaper-engine",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Wallpaper Engine run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Assassin's Creed run on Mac or Linux?"
+  },
+  {
+   "slug": "far-cry-4",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Far Cry 4 run on Mac or Linux?"
+  },
+  {
+   "slug": "project-zomboid",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Project Zomboid run on Mac or Linux?"
+  },
+  {
+   "slug": "need-for-speed-heat",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Need for Speed™ Heat run on Mac or Linux?"
+  },
+  {
+   "slug": "the-genesis-order",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "mortal-kombat-x",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Mortal Kombat X run on Mac or Linux?"
+  },
+  {
+   "slug": "jujutsu-kaisen-cursed-clash",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-4-modern-warfare",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Call of Duty 4: Modern Warfare run on Mac or Linux?"
+  },
+  {
+   "slug": "cities-skylines-ii",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Cities: Skylines II run on Mac or Linux?"
+  },
+  {
+   "slug": "watch-dogs",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Watch Dogs run on Mac or Linux?"
+  },
+  {
+   "slug": "left-4-dead-2",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Left 4 Dead 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "naruto-x-boruto-ultimate-ninja-storm-connections",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS run on Mac or Linux?"
+  },
+  {
+   "slug": "subnautica",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Subnautica run on Mac or Linux?"
+  },
+  {
+   "slug": "tekken-8",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will TEKKEN 8 run on Mac or Linux?"
+  },
+  {
+   "slug": "inzoi",
+   "status": 200,
+   "rating": "Will Not Install",
+   "title": "Will inZOI run on Mac or Linux?"
+  },
+  {
+   "slug": "ready-or-not",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Ready or Not run on Mac or Linux?"
+  },
+  {
+   "slug": "resident-evil-village",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Resident Evil Village run on Mac or Linux?"
+  },
+  {
+   "slug": "the-amazing-spider-man",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "cuphead",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Cuphead run on Mac or Linux?"
+  },
+  {
+   "slug": "bully-scholarship-edition",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Bully: Scholarship Edition run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed-brotherhood",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Assassin's Creed Brotherhood run on Mac or Linux?"
+  },
+  {
+   "slug": "bodycam",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Bodycam run on Mac or Linux?"
+  },
+  {
+   "slug": "grand-theft-auto-iii",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Grand Theft Auto III run on Mac or Linux?"
+  },
+  {
+   "slug": "the-last-of-us-part-ii-remastered",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will The Last of Us™ Part II Remastered run on Mac or Linux?"
+  },
+  {
+   "slug": "ultrakill",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Ultrakill run on Mac or Linux?"
+  },
+  {
+   "slug": "god-of-war-iii-remastered",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "need-for-speed-payback",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Need for Speed™ Payback run on Mac or Linux?"
+  },
+  {
+   "slug": "resident-evil-3",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Resident Evil 3 Remake run on Mac or Linux?"
+  },
+  {
+   "slug": "naruto-shippuden-ultimate-ninja-storm-3-full-burst",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-modern-warfare-ii",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "lossless-scaling",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Lossless Scaling run on Mac or Linux?"
+  },
+  {
+   "slug": "wwe-2k25",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will WWE 2K25 run on Mac or Linux?"
+  },
+  {
+   "slug": "geometry-dash",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Geometry Dash run on Mac or Linux?"
+  },
+  {
+   "slug": "pro-evolution-soccer-2018",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Pro Evolution Soccer 2018 run on Mac or Linux?"
+  },
+  {
+   "slug": "choo-choo-charles",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Choo-Choo Charles run on Mac or Linux?"
+  },
+  {
+   "slug": "call-of-duty-modern-warfare",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Call of Duty Modern Warfare run on Mac or Linux?"
+  },
+  {
+   "slug": "stardew-valley",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Stardew Valley run on Mac or Linux?"
+  },
+  {
+   "slug": "counter-strike-source",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Counter-Strike: Source run on Mac or Linux?"
+  },
+  {
+   "slug": "hytale",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "mafia-ii",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Mafia II run on Mac or Linux?"
+  },
+  {
+   "slug": "far-cry-2",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Far Cry 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "garry-s-mod",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "the-witcher-3-wild-hunt",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will The Witcher 3: Wild Hunt run on Mac or Linux?"
+  },
+  {
+   "slug": "prototype",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Prototype run on Mac or Linux?"
+  },
+  {
+   "slug": "resident-evil-6",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Resident Evil 6 run on Mac or Linux?"
+  },
+  {
+   "slug": "granny-escape-together",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "batman-arkham-city",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Batman: Arkham City run on Mac or Linux?"
+  },
+  {
+   "slug": "drive-beyond-horizons",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Drive Beyond Horizons run on Mac or Linux?"
+  },
+  {
+   "slug": "wwe-2k19",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will WWE 2K19 run on Mac or Linux?"
+  },
+  {
+   "slug": "terraria",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Terraria run on Mac or Linux?"
+  },
+  {
+   "slug": "batman-arkham-asylum",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Batman: Arkham Asylum run on Mac or Linux?"
+  },
+  {
+   "slug": "the-sims-4",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will The Sims 4 run on Mac or Linux?"
+  },
+  {
+   "slug": "the-elder-scrolls-v-skyrim",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will The Elder Scrolls V: Skyrim run on Mac or Linux?"
+  },
+  {
+   "slug": "need-for-speed-rivals",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Need for Speed™ Rivals run on Mac or Linux?"
+  },
+  {
+   "slug": "cities-skylines",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Cities: Skylines run on Mac or Linux?"
+  },
+  {
+   "slug": "resident-evil-5",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Resident Evil 5 run on Mac or Linux?"
+  },
+  {
+   "slug": "rise-of-the-tomb-raider",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Rise of the Tomb Raider run on Mac or Linux?"
+  },
+  {
+   "slug": "av-director-life",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "raft",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Raft run on Mac or Linux?"
+  },
+  {
+   "slug": "inside",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will INSIDE run on Mac or Linux?"
+  },
+  {
+   "slug": "poppy-playtime",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Poppy Playtime run on Mac or Linux?"
+  },
+  {
+   "slug": "battlefield-6",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Battlefield™ 6 run on Mac or Linux?"
+  },
+  {
+   "slug": "fifa-20",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "lego-batman-legacy-of-the-dark-knight",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-ghosts",
+   "status": 200,
+   "rating": "Will Not Install",
+   "title": "Will Call of Duty: Ghosts run on Mac or Linux?"
+  },
+  {
+   "slug": "slay-the-spire-2",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Slay the Spire 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "jump-force",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "hearts-of-iron-iv",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Hearts of Iron IV run on Mac or Linux?"
+  },
+  {
+   "slug": "buckshot-roulette",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Buckshot Roulette run on Mac or Linux?"
+  },
+  {
+   "slug": "left-4-dead",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Left 4 Dead run on Mac or Linux?"
+  },
+  {
+   "slug": "detroit-become-human",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Detroit: Become Human run on Mac or Linux?"
+  },
+  {
+   "slug": "dragon-ball-fighterz",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Dragon Ball FighterZ run on Mac or Linux?"
+  },
+  {
+   "slug": "dark-souls-remastered",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Dark Souls Remastered run on Mac or Linux?"
+  },
+  {
+   "slug": "call-of-duty-wwii",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Call of Duty: WWII run on Mac or Linux?"
+  },
+  {
+   "slug": "ranch-simulator-build-farm-hunt",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-black-ops-iii",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Call of Duty®: Black Ops III run on Mac or Linux?"
+  },
+  {
+   "slug": "resident-evil-7-biohazard",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Resident Evil 7 Biohazard run on Mac or Linux?"
+  },
+  {
+   "slug": "fifa-17",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will FIFA 17 run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed-rogue",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Assassin's Creed Rogue run on Mac or Linux?"
+  },
+  {
+   "slug": "femboy-futa-house",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "carx-street",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will CarX Street run on Mac or Linux?"
+  },
+  {
+   "slug": "call-of-duty-black-ops-6",
+   "status": 200,
+   "rating": "Will Not Install",
+   "title": "Will Call of Duty®: Black Ops 6 run on Mac or Linux?"
+  },
+  {
+   "slug": "clair-obscur-expedition-33",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Clair Obscur: Expedition 33 run on Mac or Linux?"
+  },
+  {
+   "slug": "moon-sweepers",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Moon Sweepers run on Mac or Linux?"
+  },
+  {
+   "slug": "farming-simulator-22",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "my-summer-car",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will My Summer Car run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed-mirage",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Assassin's Creed Mirage run on Mac or Linux?"
+  },
+  {
+   "slug": "hello-neighbor",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Hello Neighbor run on Mac or Linux?"
+  },
+  {
+   "slug": "naruto-shippuden-ultimate-ninja-storm-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "baldurs-gate-3",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Baldur's Gate 3 run on Mac or Linux?"
+  },
+  {
+   "slug": "tom-clancy-s-ghost-recon-wildlands",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "age-of-empires-ii-hd",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Age of Empires II HD run on Mac or Linux?"
+  },
+  {
+   "slug": "outlast",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Outlast run on Mac or Linux?"
+  },
+  {
+   "slug": "hogwarts-legacy",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Hogwarts Legacy run on Mac or Linux?"
+  },
+  {
+   "slug": "it-takes-two",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will It Takes Two run on Mac or Linux?"
+  },
+  {
+   "slug": "balatro",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Balatro run on Mac or Linux?"
+  },
+  {
+   "slug": "max-payne",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Max Payne run on Mac or Linux?"
+  },
+  {
+   "slug": "max-payne-3",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Max Payne 3 run on Mac or Linux?"
+  },
+  {
+   "slug": "the-binding-of-isaac-rebirth",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will The Binding of Isaac: Rebirth run on Mac or Linux?"
+  },
+  {
+   "slug": "f1-22",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will F1® 22 run on Mac or Linux?"
+  },
+  {
+   "slug": "stray",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Stray run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed-revelations",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Assassin's Creed Revelations run on Mac or Linux?"
+  },
+  {
+   "slug": "hitman",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will HITMAN™ run on Mac or Linux?"
+  },
+  {
+   "slug": "american-truck-simulator",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "quarantine-zone-the-last-check",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Quarantine Zone: The Last Check run on Mac or Linux?"
+  },
+  {
+   "slug": "farming-simulator-19",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Farming Simulator 19 run on Mac or Linux?"
+  },
+  {
+   "slug": "call-of-duty-world-at-war",
+   "status": 200,
+   "rating": "Will Not Install",
+   "title": "Will Call of Duty: World at War run on Mac or Linux?"
+  },
+  {
+   "slug": "ea-sports-fifa-21",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "getting-over-it-with-bennett-foddy",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Getting Over It with Bennett Foddy run on Mac or Linux?"
+  },
+  {
+   "slug": "mortal-kombat-komplete-edition",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "prototype-2",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Prototype 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "battlefield-bad-company-2",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Battlefield Bad Company 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "shift-at-midnight",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Shift At Midnight run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed-unity",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Assassin's Creed Unity run on Mac or Linux?"
+  },
+  {
+   "slug": "fifa-19",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will FIFA 19 run on Mac or Linux?"
+  },
+  {
+   "slug": "need-for-speed-the-run",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Need for Speed: The Run run on Mac or Linux?"
+  },
+  {
+   "slug": "the-forest",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will The Forest run on Mac or Linux?"
+  },
+  {
+   "slug": "gamble-with-your-friends",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Gamble With Your Friends run on Mac or Linux?"
+  },
+  {
+   "slug": "max-payne-2-the-fall-of-max-payne",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "mortal-kombat-11",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Mortal Kombat 11 run on Mac or Linux?"
+  },
+  {
+   "slug": "dragon-ball-z-kakarot",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will DRAGON BALL Z: KAKAROT run on Mac or Linux?"
+  },
+  {
+   "slug": "a-way-out",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will A Way Out run on Mac or Linux?"
+  },
+  {
+   "slug": "just-cause-2",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Just Cause 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed-iii",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Assassin's Creed III run on Mac or Linux?"
+  },
+  {
+   "slug": "days-gone",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Days Gone run on Mac or Linux?"
+  },
+  {
+   "slug": "gang-beasts",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Gang Beasts run on Mac or Linux?"
+  },
+  {
+   "slug": "the-crew-2",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will The Crew 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "far-cry-primal",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Far Cry Primal run on Mac or Linux?"
+  },
+  {
+   "slug": "no-i-m-not-a-human",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "spider-man-shattered-dimensions",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "dark-souls-iii",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Dark Souls III run on Mac or Linux?"
+  },
+  {
+   "slug": "undertale",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Undertale run on Mac or Linux?"
+  },
+  {
+   "slug": "hitman-blood-money",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Hitman: Blood Money run on Mac or Linux?"
+  },
+  {
+   "slug": "sons-of-the-forest",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Sons Of The Forest run on Mac or Linux?"
+  },
+  {
+   "slug": "prince-of-persia-the-forgotten-sands",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Prince of Persia: The Forgotten Sands run on Mac or Linux?"
+  },
+  {
+   "slug": "little-nightmares",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Little Nightmares run on Mac or Linux?"
+  },
+  {
+   "slug": "far-cry-5",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Far Cry 5 run on Mac or Linux?"
+  },
+  {
+   "slug": "chained-together",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "batman-arkham-origins",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Batman: Arkham Origins run on Mac or Linux?"
+  },
+  {
+   "slug": "elden-ring-nightreign",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will ELDEN RING NIGHTREIGN run on Mac or Linux?"
+  },
+  {
+   "slug": "mount-blade-ii-bannerlord",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "little-nightmares-ii",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Little Nightmares II run on Mac or Linux?"
+  },
+  {
+   "slug": "ea-sports-fc-27",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "pragmata",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will PRAGMATA run on Mac or Linux?"
+  },
+  {
+   "slug": "dishonored",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Dishonored run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed-origins",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Assassin's Creed Origins run on Mac or Linux?"
+  },
+  {
+   "slug": "five-hearts-under-one-roof",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-modern-warfare-remastered-2017",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "taxi-life-a-city-driving-simulator",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "deltarune",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Deltarune run on Mac or Linux?"
+  },
+  {
+   "slug": "crimson-desert",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Crimson Desert run on Mac or Linux?"
+  },
+  {
+   "slug": "universe-sandbox",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Universe Sandbox run on Mac or Linux?"
+  },
+  {
+   "slug": "mafia-definitive-edition",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Mafia: Definitive Edition run on Mac or Linux?"
+  },
+  {
+   "slug": "snowrunner",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will SnowRunner run on Mac or Linux?"
+  },
+  {
+   "slug": "dead-as-disco",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Dead as Disco run on Mac or Linux?"
+  },
+  {
+   "slug": "batman-arkham-knight",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Batman: Arkham Knight run on Mac or Linux?"
+  },
+  {
+   "slug": "dying-light",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Dying Light run on Mac or Linux?"
+  },
+  {
+   "slug": "prince-of-persia-the-two-thrones",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Prince of Persia: The Two Thrones run on Mac or Linux?"
+  },
+  {
+   "slug": "dying-light-the-beast",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Dying Light: The Beast run on Mac or Linux?"
+  },
+  {
+   "slug": "reanimal",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will REANIMAL run on Mac or Linux?"
+  },
+  {
+   "slug": "teardown",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Teardown run on Mac or Linux?"
+  },
+  {
+   "slug": "no-mans-sky",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will No Man's Sky run on Mac or Linux?"
+  },
+  {
+   "slug": "backrooms-escape-together",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Backrooms: Escape Together run on Mac or Linux?"
+  },
+  {
+   "slug": "sex-secrets-used-tech",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "assassins-creed-black-flag-resynced",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Assassin's Creed Black Flag Resynced run on Mac or Linux?"
+  },
+  {
+   "slug": "mewgenics",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "CrossOver Makes it Paw-sible to Play Mewgenics on Mac!"
+  },
+  {
+   "slug": "phantom-blade-zero",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Phantom Blade Zero run on Mac or Linux?"
+  },
+  {
+   "slug": "microsoft-flight-simulator",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "metal-gear-solid-snake-eater",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "megabonk",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Megabonk run on Mac or Linux?"
+  },
+  {
+   "slug": "metal-gear-solid-v-the-phantom-pain",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Metal Gear Solid V: The Phantom Pain run on Mac or Linux?"
+  },
+  {
+   "slug": "rimworld",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will RimWorld run on Mac or Linux?"
+  },
+  {
+   "slug": "devil-may-cry-5",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Devil May Cry 5 run on Mac or Linux?"
+  },
+  {
+   "slug": "naruto-ultimate-ninja-storm",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "lego-marvel-super-heroes",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will LEGO® Marvel™ Super Heroes run on Mac or Linux?"
+  },
+  {
+   "slug": "over-the-hill",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will over the hill run on Mac or Linux?"
+  },
+  {
+   "slug": "silent-hill-f",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Silent Hill f run on Mac or Linux?"
+  },
+  {
+   "slug": "mouse-p-i-for-hire",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "dragon-ball-xenoverse-2",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will DRAGON BALL XENOVERSE 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "deadpool",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Deadpool run on Mac or Linux?"
+  },
+  {
+   "slug": "escape-the-backrooms",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Escape the Backrooms run on Mac or Linux?"
+  },
+  {
+   "slug": "my-winter-car",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "lethal-company",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "crusader-kings-iii",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Crusader Kings III run on Mac or Linux?"
+  },
+  {
+   "slug": "honeyselect2libido-dx",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "gas-station-simulator",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Gas Station Simulator run on Mac or Linux?"
+  },
+  {
+   "slug": "far-cry-6",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Far Cry 6 run on Mac or Linux?"
+  },
+  {
+   "slug": "fallout-new-vegas-ultimate-edition",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-modern-warfare-iii",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "paralives",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "human-fall-flat",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Human Fall Flat run on Mac or Linux?"
+  },
+  {
+   "slug": "supermarket-simulator",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Supermarket Simulator run on Mac or Linux?"
+  },
+  {
+   "slug": "granny",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Granny run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed-valhalla",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Assassin's Creed Valhalla run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed-odyssey",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Assassin's Creed Odyssey run on Mac or Linux?"
+  },
+  {
+   "slug": "bloodborne",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "tom-clancy-s-splinter-cell-blacklist",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "house-party",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will House Party run on Mac or Linux?"
+  },
+  {
+   "slug": "totally-accurate-battle-simulator",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Totally Accurate Battle Simulator run on Mac or Linux?"
+  },
+  {
+   "slug": "green-hell",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Green Hell run on Mac or Linux?"
+  },
+  {
+   "slug": "assassin-s-creed-syndicate",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "kerbal-space-program",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Kerbal Space Program run on Mac or Linux?"
+  },
+  {
+   "slug": "the-blood-of-dawnwalker",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will The Blood of Dawnwalker run on Mac or Linux?"
+  },
+  {
+   "slug": "stellar-blade",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Stellar Blade™ run on Mac or Linux?"
+  },
+  {
+   "slug": "mx-bikes",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will MX Bikes run on Mac or Linux?"
+  },
+  {
+   "slug": "assassins-creed-shadows",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Assassin's Creed Shadows run on Mac or Linux?"
+  },
+  {
+   "slug": "surroundead",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will SurrounDead run on Mac or Linux?"
+  },
+  {
+   "slug": "car-dealership-simulator-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "attack-on-titan-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "samson",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "medal-of-honor",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Medal of Honor™ run on Mac or Linux?"
+  },
+  {
+   "slug": "five-hearts-under-one-roof-season2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "half-sword",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Half Sword run on Mac or Linux?"
+  },
+  {
+   "slug": "jojo-s-bizarre-adventure-all-star-battle-r",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "silent-hill-2-remake",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "kingdom-come-deliverance-ii",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Kingdom Come: Deliverance II run on Mac or Linux?"
+  },
+  {
+   "slug": "shadow-of-the-tomb-raider",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Shadow of the Tomb Raider run on Mac or Linux?"
+  },
+  {
+   "slug": "the-crew",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will The Crew run on Mac or Linux?"
+  },
+  {
+   "slug": "riders-republic",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Riders Republic run on Mac or Linux?"
+  },
+  {
+   "slug": "planet-zoo",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Planet Zoo run on Mac or Linux?"
+  },
+  {
+   "slug": "split-fiction",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Split Fiction run on Mac or Linux?"
+  },
+  {
+   "slug": "ark-survival-evolved",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "mafia-iii",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "minecraft-dungeons",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Minecraft Dungeons run on Mac or Linux?"
+  },
+  {
+   "slug": "rooftops-alleys-the-parkour-game",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "sniper-elite-4",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Sniper Elite 4 run on Mac or Linux?"
+  },
+  {
+   "slug": "blasphemous",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Blasphemous run on Mac or Linux?"
+  },
+  {
+   "slug": "devil-may-cry-4",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Devil May Cry 4 run on Mac or Linux?"
+  },
+  {
+   "slug": "tcg-card-shop-simulator",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "car-dealer-simulator",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "five-nights-at-freddy-s",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "need-for-speed-hot-pursuit-remastered",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Need for Speed™ Hot Pursuit Remastered run on Mac or Linux?"
+  },
+  {
+   "slug": "ride-5",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will RIDE 5 run on Mac or Linux?"
+  },
+  {
+   "slug": "ultra-street-fighter-iv",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Ultra Street Fighter IV run on Mac or Linux?"
+  },
+  {
+   "slug": "sifu",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Sifu run on Mac or Linux?"
+  },
+  {
+   "slug": "invincible-vs",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Invincible VS run on Mac or Linux?"
+  },
+  {
+   "slug": "honeycome-come-come-party",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "persona-5-royal",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Persona 5 Royal run on Mac or Linux?"
+  },
+  {
+   "slug": "sniper-elite-3",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Sniper Elite 3 run on Mac or Linux?"
+  },
+  {
+   "slug": "spec-ops-the-line",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Spec Ops: The Line run on Mac or Linux?"
+  },
+  {
+   "slug": "command-conquer-generals-zero-hour",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "fallout-3-game-of-the-year-edition",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-2",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Call of Duty 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "car-service-together",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "battlefield-4-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "valheim",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Valheim run on Mac or Linux?"
+  },
+  {
+   "slug": "only-up",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "pc-building-simulator-2",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will PC Building Simulator 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "enshrouded",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Enshrouded run on Mac or Linux?"
+  },
+  {
+   "slug": "pacify",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "miside",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will MiSide run on Mac or Linux?"
+  },
+  {
+   "slug": "metal-gear-rising-revengeance",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Metal Gear Rising: Revengeance run on Mac or Linux?"
+  },
+  {
+   "slug": "bloons-td-6",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Bloons TD 6 run on Mac or Linux?"
+  },
+  {
+   "slug": "hades",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Hades run on Mac or Linux?"
+  },
+  {
+   "slug": "celeste",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Celeste run on Mac or Linux?"
+  },
+  {
+   "slug": "mad-max",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Mad Max run on Mac or Linux?"
+  },
+  {
+   "slug": "factorio",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Factorio run on Mac or Linux?"
+  },
+  {
+   "slug": "gamer-stop-simulator",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-advanced-warfare",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "mimic-party",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "half-life-2",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Half-Life 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "resident-evil",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "hades-ii",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Hades II run on Mac or Linux?"
+  },
+  {
+   "slug": "mudrunner",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will MudRunner run on Mac or Linux?"
+  },
+  {
+   "slug": "five-nights-at-freddy-s-security-breach",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "little-nightmares-iii",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Little Nightmares III run on Mac or Linux?"
+  },
+  {
+   "slug": "dayz",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Dayz run on Mac or Linux?"
+  },
+  {
+   "slug": "fears-to-fathom-ironbark-lookout",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Fears to Fathom - Ironbark Lookout run on Mac or Linux?"
+  },
+  {
+   "slug": "l-a-noire",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "mortal-shell-ii",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "tomb-raider-underworld",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Tomb Raider: Underworld run on Mac or Linux?"
+  },
+  {
+   "slug": "five-nights-at-freddy-s-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "wobbly-life",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Wobbly Life run on Mac or Linux?"
+  },
+  {
+   "slug": "rust",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Rust run on Mac or Linux?"
+  },
+  {
+   "slug": "inazuma-eleven-victory-road",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will INAZUMA ELEVEN: Victory Road run on Mac or Linux?"
+  },
+  {
+   "slug": "minecraft-dungeons-ii",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Minecraft Dungeons II run on Mac or Linux?"
+  },
+  {
+   "slug": "stronghold-crusader-definitive-edition",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Stronghold Crusader: Definitive Edition run on Mac or Linux?"
+  },
+  {
+   "slug": "call-of-duty-2003",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "satisfactory",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Satisfactory run on Mac or Linux?"
+  },
+  {
+   "slug": "the-long-drive",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will The Long Drive run on Mac or Linux?"
+  },
+  {
+   "slug": "ark-survival-ascended",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will ARK: Survival Ascended run on Mac or Linux?"
+  },
+  {
+   "slug": "dead-cells",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Dead Cells run on Mac or Linux?"
+  },
+  {
+   "slug": "marvel-s-avengers-the-definitive-edition",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "minecraft-story-mode-complete-season",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "metal-gear-solid-v-ground-zeroes",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "uncharted-the-nathan-drake-collection",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "windrose",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Windrose run on Mac or Linux?"
+  },
+  {
+   "slug": "bus-simulator-21-next-stop",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "onimusha-way-of-the-sword",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Onimusha: Way of the Sword run on Mac or Linux?"
+  },
+  {
+   "slug": "nine-sols",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Nine Sols run on Mac or Linux?"
+  },
+  {
+   "slug": "bombanana",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "mafia-the-old-country",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Mafia: The Old Country run on Mac or Linux?"
+  },
+  {
+   "slug": "five-nights-at-freddy-s-4",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "battlefield-v",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Battlefield V run on Mac or Linux?"
+  },
+  {
+   "slug": "feed-and-grow-fish",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "death-stranding-2-on-the-beach",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will DEATH STRANDING 2: ON THE BEACH run on Mac or Linux?"
+  },
+  {
+   "slug": "hitman-2",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Hitman 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "forza-motorsport",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "lies-of-p",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Lies of P run on Mac or Linux?"
+  },
+  {
+   "slug": "the-elder-scrolls-iv-oblivion-remastered",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "alan-wake",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Alan Wake run on Mac or Linux?"
+  },
+  {
+   "slug": "limbo",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will LIMBO run on Mac or Linux?"
+  },
+  {
+   "slug": "manor-lords",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "carx-drift-racing-online",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will CarX Drift Racing Online run on Mac or Linux?"
+  },
+  {
+   "slug": "freshwomen-season-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "mount-blade-warband",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "halo-the-master-chief-collection",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Halo: The Master Chief Collection run on Mac or Linux?"
+  },
+  {
+   "slug": "control-resonant",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will CONTROL Resonant run on Mac or Linux?"
+  },
+  {
+   "slug": "dragon-ball-xenoverse",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Dragon Ball XenoVerse run on Mac or Linux?"
+  },
+  {
+   "slug": "grounded-2",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Grounded 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "plants-vs-zombies-replanted",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Plants vs. Zombies™: Replanted run on Mac or Linux?"
+  },
+  {
+   "slug": "house-flipper-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "roadcraft",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will RoadCraft run on Mac or Linux?"
+  },
+  {
+   "slug": "dave-the-diver",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-black-ops-cold-war",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Call of Duty®: Black Ops Cold War run on Mac or Linux?"
+  },
+  {
+   "slug": "wuchang-fallen-feathers",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will WUCHANG: Fallen Feathers run on Mac or Linux?"
+  },
+  {
+   "slug": "plague-inc-evolved",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Plague Inc: Evolved run on Mac or Linux?"
+  },
+  {
+   "slug": "road-to-vostok",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "fallout-4",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Fallout 4 run on Mac or Linux?"
+  },
+  {
+   "slug": "devil-may-cry-hd-collection",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Devil May Cry HD Collection run on Mac or Linux?"
+  },
+  {
+   "slug": "street-fighter-v",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Street Fighter V run on Mac or Linux?"
+  },
+  {
+   "slug": "watch-dogs-legion",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Watch Dogs Legion run on Mac or Linux?"
+  },
+  {
+   "slug": "stranded-deep",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Stranded Deep run on Mac or Linux?"
+  },
+  {
+   "slug": "restory-chill-electronics-repairs",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will ReStory: Chill Electronics Repairs run on Mac or Linux?"
+  },
+  {
+   "slug": "mafia",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Mafia run on Mac or Linux?"
+  },
+  {
+   "slug": "one-piece-pirate-warriors-4",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will ONE PIECE: PIRATE WARRIORS 4 run on Mac or Linux?"
+  },
+  {
+   "slug": "world-war-z",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "police-simulator-patrol-officers",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Police Simulator: Patrol Officers run on Mac or Linux?"
+  },
+  {
+   "slug": "call-of-duty-vanguard-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "just-cause-3",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Just Cause 3 run on Mac or Linux?"
+  },
+  {
+   "slug": "retro-rewind-video-store-simulator",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Retro Rewind - Video Store Simulator run on Mac or Linux?"
+  },
+  {
+   "slug": "dying-light-2-stay-human",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Dying Light 2 Stay Human run on Mac or Linux?"
+  },
+  {
+   "slug": "fields-of-mistria",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "the-witcher-2-assassins-of-kings-enhanced-edition",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "half-life",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Half-Life run on Mac or Linux?"
+  },
+  {
+   "slug": "contraband-police",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Contraband Police run on Mac or Linux?"
+  },
+  {
+   "slug": "solo-leveling-arise-overdrive",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Solo Leveling: ARISE OVERDRIVE run on Mac or Linux?"
+  },
+  {
+   "slug": "spaceengine",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "omori",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will OMORI run on Mac or Linux?"
+  },
+  {
+   "slug": "cloverpit",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will CloverPit run on Mac or Linux?"
+  },
+  {
+   "slug": "nier-automata",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will NieR: Automata run on Mac or Linux?"
+  },
+  {
+   "slug": "far-cry-new-dawn",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Far Cry New Dawn run on Mac or Linux?"
+  },
+  {
+   "slug": "risk-of-rain-2",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Risk of Rain 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "the-coffin-of-andy-and-leyley",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will The Coffin of Andy and Leyley run on Mac or Linux?"
+  },
+  {
+   "slug": "assetto-corsa-evo",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Assetto Corsa EVO run on Mac or Linux?"
+  },
+  {
+   "slug": "ultimate-epic-battle-simulator-2",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Ultimate Epic Battle Simulator 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "subnautica-below-zero",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Subnautica: Below Zero run on Mac or Linux?"
+  },
+  {
+   "slug": "plants-vs-zombies",
+   "status": 200,
+   "rating": "Will Not Install",
+   "title": "Will Plants vs. Zombies run on Mac or Linux?"
+  },
+  {
+   "slug": "metro-2033-redux",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Metro 2033 Redux run on Mac or Linux?"
+  },
+  {
+   "slug": "resident-evil-revelations-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "driver-san-francisco",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Driver San Francisco run on Mac or Linux?"
+  },
+  {
+   "slug": "city-car-driving",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will City Car Driving run on Mac or Linux?"
+  },
+  {
+   "slug": "big-walk",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "portal-2",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Portal 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "car-mechanic-simulator-2021",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Car Mechanic Simulator 2021 run on Mac or Linux?"
+  },
+  {
+   "slug": "rayman-legends",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Rayman Legends run on Mac or Linux?"
+  },
+  {
+   "slug": "machine-party",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Machine Party run on Mac or Linux?"
+  },
+  {
+   "slug": "cult-of-the-lamb-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "saints-row-the-third",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Saints Row: The Third run on Mac or Linux?"
+  },
+  {
+   "slug": "grand-theft-auto-vi",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "freshwomen-season-3",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "halo-campaign-evolved",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Halo: Campaign Evolved run on Mac or Linux?"
+  },
+  {
+   "slug": "stellaris",
+   "status": 200,
+   "rating": "Will Not Install",
+   "title": "Will Stellaris run on Mac or Linux?"
+  },
+  {
+   "slug": "the-walking-dead",
+   "status": 200,
+   "rating": "Will Not Install",
+   "title": "Will The Walking Dead run on Mac or Linux?"
+  },
+  {
+   "slug": "portal",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Portal run on Mac or Linux?"
+  },
+  {
+   "slug": "people-playground",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will People Playground run on Mac or Linux?"
+  },
+  {
+   "slug": "nomad-drive",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "fears-to-fathom-scratch-creek",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "jurassic-world-evolution-2",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Jurassic World Evolution 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "beast-of-reincarnation",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Beast of Reincarnation run on Mac or Linux?"
+  },
+  {
+   "slug": "the-sims-3",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will The Sims 3 run on Mac or Linux?"
+  },
+  {
+   "slug": "slime-rancher-2",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Slime Rancher 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "just-cause-4",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "dmc-devil-may-cry",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will DmC: Devil May Cry run on Mac or Linux?"
+  },
+  {
+   "slug": "lego-marvel-super-heroes-2",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will LEGO® Marvel Super Heroes 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "crosshair-x",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "final-fantasy-vii-remake-intergrade",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will FINAL FANTASY VII REMAKE INTERGRADE run on Mac or Linux?"
+  },
+  {
+   "slug": "age-of-empires-ii-definitive-edition",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Age of Empires II: Definitive Edition run on Mac or Linux?"
+  },
+  {
+   "slug": "librarian-tidy-up-the-arcane-library",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Librarian: Tidy Up the Arcane Library! run on Mac or Linux?"
+  },
+  {
+   "slug": "mall-simulator",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Mall Simulator run on Mac or Linux?"
+  },
+  {
+   "slug": "burnout-paradise-remastered",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Burnout™ Paradise Remastered run on Mac or Linux?"
+  },
+  {
+   "slug": "i-am-fish",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will I Am Fish run on Mac or Linux?"
+  },
+  {
+   "slug": "battlefield-1",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Battlefield 1 run on Mac or Linux?"
+  },
+  {
+   "slug": "outbound",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Outbound run on Mac or Linux?"
+  },
+  {
+   "slug": "assetto-corsa-competizione",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Assetto Corsa Competizione run on Mac or Linux?"
+  },
+  {
+   "slug": "7-days-to-die",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will 7 Days to Die run on Mac or Linux?"
+  },
+  {
+   "slug": "motel-manager-simulator",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "life-is-strange",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Life is Strange run on Mac or Linux?"
+  },
+  {
+   "slug": "bayonetta",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Bayonetta run on Mac or Linux?"
+  },
+  {
+   "slug": "dressmaker",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "europa-universalis-v",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Europa Universalis V run on Mac or Linux?"
+  },
+  {
+   "slug": "dark-souls-ii",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Dark Souls II run on Mac or Linux?"
+  },
+  {
+   "slug": "s-t-a-l-k-e-r-2-heart-of-chornobyl",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "yapyap",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "internet-cafe-simulator-2",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Internet Cafe Simulator 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "crack",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "star-wars-jedi-fallen-order",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will STAR WARS Jedi: Fallen Order run on Mac or Linux?"
+  },
+  {
+   "slug": "probably-stolen-cyberpunk-shopkeeper-sim",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "outlast-2",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Outlast 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "assetto-corsa-rally",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Assetto Corsa Rally run on Mac or Linux?"
+  },
+  {
+   "slug": "runescape-dragonwilds",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will RuneScape: Dragonwilds run on Mac or Linux?"
+  },
+  {
+   "slug": "ultimate-marvel-vs-capcom-3",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Ultimate Marvel vs Capcom 3 run on Mac or Linux?"
+  },
+  {
+   "slug": "tom-clancy-s-ghost-recon-future-soldier",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "date-everything",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Date Everything! run on Mac or Linux?"
+  },
+  {
+   "slug": "scam-with-your-friends",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Scam With Your Friends run on Mac or Linux?"
+  },
+  {
+   "slug": "roadside-research",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Roadside Research run on Mac or Linux?"
+  },
+  {
+   "slug": "that-s-not-my-neighbor",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "doom",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "manhunt",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Manhunt run on Mac or Linux?"
+  },
+  {
+   "slug": "arma-reforger",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Arma Reforger run on Mac or Linux?"
+  },
+  {
+   "slug": "powerwash-simulator-2",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will PowerWash Simulator 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "hello-neighbor-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "dark-souls-ii-scholar-of-the-first-sin",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Dark Souls II: Scholar of the First Sin run on Mac or Linux?"
+  },
+  {
+   "slug": "motor-town-behind-the-wheel",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Motor Town: Behind The Wheel run on Mac or Linux?"
+  },
+  {
+   "slug": "the-exit-8-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "the-killing-antidote",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will The Killing Antidote run on Mac or Linux?"
+  },
+  {
+   "slug": "spaceflight-simulator",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "outer-wilds",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Outer Wilds run on Mac or Linux?"
+  },
+  {
+   "slug": "sniper-ghost-warrior-contracts-2",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Sniper Ghost Warrior Contracts 2 run on Mac or Linux?"
+  },
+  {
+   "slug": "blade-and-sorcery",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "mimesis",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will MIMESIS run on Mac or Linux?"
+  },
+  {
+   "slug": "scritchy-scratchy",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Scritchy Scratchy run on Mac or Linux?"
+  },
+  {
+   "slug": "state-of-decay-2",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "kingdom-hearts-hd-1-5-2-5-remix",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "derail-valley",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Derail Valley run on Mac or Linux?"
+  },
+  {
+   "slug": "motogp-25",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "avatar-legends-the-fighting-game",
+   "status": 200,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "injustice-gods-among-us-ultimate-edition",
+   "status": 200,
+   "rating": "Runs Well",
+   "title": "Will Injustice: Gods Among Us Ultimate Edition run on Mac or Linux?"
+  },
+  {
+   "slug": "hitman-contracts",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Hitman: Contracts run on Mac or Linux?"
+  },
+  {
+   "slug": "spore",
+   "status": 200,
+   "rating": "Limited Functionality",
+   "title": "Will Spore run on Mac or Linux?"
+  }
+ ],
+ "trendingAndPodium": [
+  {
+   "slug": "grand-theft-auto-v",
+   "status": 200,
+   "found": true,
+   "rating": "Runs Great",
+   "title": "Will Grand Theft Auto V Legacy Edition run on Mac or Linux?"
+  },
+  {
+   "slug": "grand-theft-auto-v-enhanced",
+   "status": 200,
+   "found": true,
+   "rating": "Limited Functionality",
+   "title": "Will Grand Theft Auto V Enhanced run on Mac or Linux?"
+  },
+  {
+   "slug": "grand-theft-auto-iv",
+   "status": 200,
+   "found": true,
+   "rating": "Limited Functionality",
+   "title": "Will Grand Theft Auto IV run on Mac or Linux?"
+  },
+  {
+   "slug": "grand-theft-auto-vi",
+   "status": 200,
+   "found": false,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "pc-store-together",
+   "status": 200,
+   "found": false,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "god-of-war-iii-remastered",
+   "status": 200,
+   "found": false,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "call-of-duty-modern-warfare-4",
+   "status": 200,
+   "found": false,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "grand-theft-auto-san-andreas-definitive-edition",
+   "status": 200,
+   "found": false,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "phantom-blade-zero",
+   "status": 200,
+   "rating": "Installs, Will Not Run",
+   "title": "Will Phantom Blade Zero run on Mac or Linux?"
+  },
+  {
+   "slug": "no-asteroids",
+   "status": 200,
+   "found": false,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "ea-sports-fc-27",
+   "status": 200,
+   "found": false,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "shred-a-billion",
+   "status": 200,
+   "found": false,
+   "rating": null,
+   "title": "404 Not Found"
+  },
+  {
+   "slug": "moon-sweepers",
+   "status": 200,
+   "rating": "Runs Great",
+   "title": "Will Moon Sweepers run on Mac or Linux?"
+  },
+  {
+   "slug": "beamng-drive",
+   "status": 200,
+   "found": false,
+   "rating": null,
+   "title": "404 Not Found"
+  }
+ ]
+}
