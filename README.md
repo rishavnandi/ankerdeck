@@ -22,6 +22,14 @@ Open <http://localhost:8080>. Configuration is optional:
 
 ## Refresh a weekly snapshot
 
+Run the full automated pipeline (AnkerGames charts + live CrossOver ratings + SQLite & Neon seed + git push):
+
+```sh
+./scripts/weekly-update.sh --force
+```
+
+Or run the individual steps manually:
+
 1. Fetch fresh AnkerGames charts (500 top + 20 trending) via `httpcloak` and resolve real CodeWeavers slugs against CodeWeavers' public compatibility sitemap (`sitemap-c4p`) and `data/crossover-aliases.json`:
 
 ```sh
@@ -30,11 +38,14 @@ uv run scripts/refresh-snapshot.py
 
 This carries forward verified ratings from `data/weekly-snapshot.json`, replaces unmatched 404 links with CodeWeavers search links, and writes only newly matched unrated slugs to `data/crossover-slugs.json`.
 
-2. If `data/crossover-slugs.json` is non-empty, open `https://www.codeweavers.com/` in Chrome, paste `scripts/crossover-check.js` into DevTools, run `copy(await crossoverCheck(<slugs>))`, save the JSON to `data/crossover-ratings.json`, and map the ratings through `ratings.go`:
+2. Fetch live CrossOver Mac ratings with local Chrome (off-screen, no manual DevTools copy/paste) and map them through `ratings.go`:
 
 ```sh
+uv run scripts/fetch-crossover.py --snapshot data/weekly-snapshot.json --out data/crossover-ratings.json
 go run . -apply-ratings data/crossover-ratings.json
 ```
+
+(`scripts/crossover-check.js` remains available as a manual Chrome DevTools fallback.)
 
 3. Seed local SQLite or production Neon PostgreSQL:
 
@@ -48,6 +59,10 @@ export DATABASE_URL='<Neon pooled connection URL>'
 ```
 
 Keep `DATABASE_URL` in your shell or a secret manager. Never commit credentials to Git.
+
+## Automated weekly schedule (macOS)
+
+On macOS, a user LaunchAgent (`~/Library/LaunchAgents/com.rishav.ankerdeck.weekly.plist`) runs `scripts/weekly-update.sh` at login (`RunAtLoad`) and every hour (`StartInterval`). The script stores the last successful run timestamp in `~/Library/Application Support/ankerdeck/last-run` and exits immediately until 7 days have passed, so missed runs after a shutdown, reboot, or offline period catch up automatically on the next boot. Logs write to `~/Library/Logs/ankerdeck-weekly.log`.
 
 ## Data and compatibility ratings
 
