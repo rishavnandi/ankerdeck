@@ -3,6 +3,7 @@ package main
 import (
 	"bytes"
 	"embed"
+	"fmt"
 	"html/template"
 	"io/fs"
 	"log/slog"
@@ -28,6 +29,7 @@ func NewApp(snapshot Snapshot) (*App, error) {
 		"num":          formatNum,
 		"ago":          ago,
 		"genres":       genreLabel,
+		"genreSearch":  genreSearch,
 		"initial":      initial,
 		"take":         takeGames,
 		"ratingLegend": ratingLegend,
@@ -124,6 +126,33 @@ func (p PageData) UpdatedText() string {
 		return "No saved chart data"
 	}
 	return "Updated " + ago(updated)
+}
+
+func (p PageData) TopSummary() string {
+	return ratingSummaryText(p.Snapshot.Top)
+}
+
+func (p PageData) ListSummary() string {
+	return ratingSummaryText(p.Games)
+}
+
+func ratingSummaryText(games []Game) string {
+	if len(games) == 0 {
+		return "CrossOver ratings for Mac"
+	}
+	rated, good := 0, 0
+	for _, g := range games {
+		if g.Compat.Stars > 0 {
+			rated++
+			if g.Compat.Stars >= 4 {
+				good++
+			}
+		}
+	}
+	if rated == 0 {
+		return "CrossOver ratings for Mac"
+	}
+	return fmt.Sprintf("%d of %d rated · %d run well or better", rated, len(games), good)
 }
 
 func securityHeaders(next http.Handler) http.Handler {

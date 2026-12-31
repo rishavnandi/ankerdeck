@@ -53,6 +53,10 @@ func genreLabel(genres []string) string {
 	return strings.Join(genres, " · ")
 }
 
+func genreSearch(genres []string) string {
+	return strings.ToLower(strings.Join(genres, " "))
+}
+
 func initial(s string) string {
 	for _, r := range s {
 		return strings.ToUpper(string(r))

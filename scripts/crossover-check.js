@@ -1,50 +1,76 @@
-// Fetches CodeWeavers CrossOver Mac ratings for a list of game slugs.
+// Fetches CodeWeavers CrossOver Mac ratings for verified sitemap slugs.
 //
 // Run in the DevTools console on https://www.codeweavers.com/ after the
 // Cloudflare check has passed. Requests are same-origin and use your browser
 // session, so plain scripts outside the browser are blocked.
 //
 // Usage:
-//   1. Paste this file into the console and press Enter.
-//   2. Run: await crossoverCheck(["god-of-war", "minecraft"])
-//      or:  await crossoverCheck(slugsFromSnapshot)
-//   3. Copy the returned JSON into a file, e.g. data/crossover-ratings.json.
-//
-// Each result is one of:
-//   { slug, found: true,  rating: "Runs Great", title: "...", url: "..." }
-//   { slug, found: false, rating: null, title: "...", url: "..." }   no page under this slug
-//   { slug, error: "..." }                                             network or parse failure
+//   1. Run `uv run scripts/refresh-snapshot.py` to refresh charts and write only
+//      the unrated real CodeWeavers slugs to data/crossover-slugs.json.
+//   2. Paste this file into the CodeWeavers DevTools console and press Enter.
+//   3. Run: copy(await crossoverCheck(<paste data/crossover-slugs.json>))
+//   4. Save clipboard JSON to data/crossover-ratings.json and run:
+//      go run . -apply-ratings data/crossover-ratings.json
 //
 // Stars are not assigned here. Map the rating text to stars in ratings.go so
 // the backend stays the single place that defines the scale.
 
-async function crossoverCheck(slugs, { concurrency = 4, delayMs = 150 } = {}) {
+async function crossoverCheck(entries, { concurrency = 3, delayMs = 250 } = {}) {
+  const slugs = [
+    ...new Set(
+      (entries || [])
+        .map((item) => (typeof item === "string" ? item : item?.slug || ""))
+        .map((s) => s.trim())
+        .filter(Boolean)
+    ),
+  ];
+
   const results = {};
-  const queue = [...new Set(slugs)];
+  const queue = [...slugs];
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  const clean = (s) => (s || "").replace(/\s+/g, " ").trim();
 
   const checkOne = async (slug) => {
-    const url = `/compatibility/crossover/${slug}`;
-    const res = await fetch(url, { credentials: "include" });
+    const path = `/compatibility/crossover/${encodeURIComponent(slug)}`;
+    const fullUrl = location.origin + path;
+    const res = await fetch(path, { credentials: "include" });
     if (res.status !== 200) {
-      return { slug, error: `HTTP ${res.status}`, url: location.origin + url };
+      return { slug, error: `HTTP ${res.status}`, url: fullUrl };
     }
     const html = await res.text();
     const doc = new DOMParser().parseFromString(html, "text/html");
-    const title = (doc.title || "").replace(/\s*\|\s*CodeWeavers$/, "").trim();
+    const pageTitle = clean(doc.title);
 
     // CodeWeavers serves a missing game as HTTP 200 with a "404 Not Found" title.
-    if (/^404 Not Found/i.test(doc.title || "")) {
-      return { slug, found: false, rating: null, title, url: location.origin + url };
+    if (/^404 Not Found/i.test(pageTitle)) {
+      return { slug, found: false, rating: null, title: "", url: fullUrl };
     }
 
-    const match = doc.body.innerText.match(/Mac Rating\s*\n\s*(.+)/);
+    const h1 = clean(doc.querySelector("h1")?.textContent);
+    const title = h1 || pageTitle.replace(/\s*\|\s*CodeWeavers$/, "").trim();
+
+    const macBlock = doc.querySelector("#appRating .os_Mac");
+    let rating = clean(macBlock?.querySelector(".txt_yellow")?.textContent) || null;
+    const activeStars = macBlock
+      ? macBlock.querySelectorAll("ul.star-rating-table li.active").length
+      : 0;
+    const lastTestedRaw = clean(macBlock?.querySelector(".text-muted")?.textContent);
+    const lastTested = lastTestedRaw.replace(/^Last Tested:\s*/i, "").trim();
+
+    if (!rating) {
+      const bodyText = doc.body?.textContent || "";
+      const match = bodyText.match(/Mac Rating\s+([A-Za-z ,]+)/);
+      if (match) rating = clean(match[1]);
+    }
+
     return {
       slug,
       found: true,
-      rating: match ? match[1].trim() : null,
+      rating,
+      stars: activeStars,
+      lastTested,
       title,
-      url: location.origin + url,
+      url: fullUrl,
     };
   };
 
@@ -75,5 +101,9 @@ async function crossoverCheck(slugs, { concurrency = 4, delayMs = 150 } = {}) {
     }, {}),
   };
   console.log("crossoverCheck summary", summary);
-  return JSON.stringify({ checkedAt: new Date().toISOString(), summary, results: ordered }, null, 2);
+  return JSON.stringify(
+    { checkedAt: new Date().toISOString(), summary, results: ordered },
+    null,
+    2
+  );
 }

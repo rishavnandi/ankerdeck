@@ -2,22 +2,23 @@ package main
 
 import "time"
 
-// Game is one ranked entry in a manually imported AnkerGames chart snapshot.
+// Game is one ranked entry in an AnkerGames chart snapshot.
 type Game struct {
-	Rank      int
-	Title     string
-	URL       string
-	Image     string
-	Genres    []string
-	Year      int
-	Size      string
-	Downloads int64
-	Week      int64
-	Move      string
-	MoveClass string
-	Weeks     int
-	Peak      string
-	Compat    Compat
+	Rank        int
+	Title       string
+	URL         string
+	Image       string
+	Genres      []string
+	Year        int
+	Size        string
+	Downloads   int64
+	Week        int64
+	Move        string
+	MoveClass   string
+	Weeks       int
+	Peak        string
+	SteamAgrees bool `json:",omitempty"`
+	Compat      Compat
 }
 
 // Compat contains the static rating fields used to render a game's badge.
@@ -30,6 +31,7 @@ type Compat struct {
 	MatchName    string
 	URL          string
 	Tooltip      string
+	LastTested   string `json:",omitempty"`
 	Checked      bool
 	CheckedAt    time.Time
 	MatchVersion int

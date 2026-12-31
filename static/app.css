@@ -360,7 +360,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
 .move.new {
   color: var(--blue);
 }
-.move.crown {
+.move.crown,.move.same {
   color: var(--muted);
 }
 .thumb {
@@ -602,10 +602,12 @@ a.compat:hover {
 .search-field input:focus-visible {
   outline: none;
 }
-.rating-filter {
+.toolbar-controls {
+  display: flex;
+  gap: 10px;
   margin-left: auto;
 }
-.rating-filter select {
+.rating-filter select,.sort-filter select {
   height: 40px;
   max-width: 100%;
   padding: 0 36px 0 12px;
@@ -867,10 +869,12 @@ a.compat:hover {
     max-width: none;
     flex: auto;
   }
-  .rating-filter {
+  .toolbar-controls {
     margin: 0;
+    flex-direction: column;
+    gap: 10px;
   }
-  .rating-filter select {
+  .rating-filter select,.sort-filter select {
     width: 100%;
   }
   .table-heading {

@@ -31,7 +31,19 @@ func run(log *slog.Logger) error {
 	defer stop()
 
 	seedPath := flag.String("seed", "", "Import a chart snapshot JSON into the configured database and exit")
+	ratingsPath := flag.String("apply-ratings", "", "Apply CodeWeavers ratings JSON to a snapshot file using ratings.go and exit")
+	snapshotPath := flag.String("snapshot", "data/weekly-snapshot.json", "Snapshot JSON file used with -apply-ratings")
 	flag.Parse()
+
+	if *ratingsPath != "" {
+		updated, err := applyRatingsFile(*snapshotPath, *ratingsPath)
+		if err != nil {
+			return err
+		}
+		log.Info("ratings applied", "updated", updated, "snapshot", *snapshotPath)
+		return nil
+	}
+
 	addr := env("ADDR", ":"+env("PORT", "8080"))
 	hosted := os.Getenv("VERCEL") == "1"
 

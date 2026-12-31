@@ -91,8 +91,8 @@ func TestStaticAssetsAndThemeCacheVersion(t *testing.T) {
 	}
 	page := httptest.NewRecorder()
 	app.Handler().ServeHTTP(page, httptest.NewRequest("GET", "/", nil))
-	if !strings.Contains(page.Body.String(), "/static/app.css?v=5") {
-		t.Fatal("home page does not bust the stylesheet cache")
+	if !strings.Contains(page.Body.String(), "/static/app.css?v=6") || !strings.Contains(page.Body.String(), "/static/app.js?v=7") {
+		t.Fatal("home page does not bust the stylesheet and script cache")
 	}
 }
 

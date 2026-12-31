@@ -15,30 +15,36 @@
       </div>
     </div>
     <div class="list-toolbar">
-      <label class="search-field">{{template "search-icon"}}<span class="sr-only">Search games</span><input type="search" id="game-search" placeholder="Search games" autocomplete="off"></label>
-      <label class="rating-filter"><span class="sr-only">Filter by CrossOver rating</span><select id="rating-filter"><option value="all">All CrossOver ratings</option><option value="recommended">Runs well or better</option><option value="playable">Some issues</option><option value="issues">Major issues or broken</option><option value="unknown">No rating yet</option></select></label>
+      <label class="search-field">{{template "search-icon"}}<span class="sr-only">Search games by title or genre</span><input type="search" id="game-search" placeholder="Search title or genre" autocomplete="off"></label>
+      <div class="toolbar-controls">
+        <label class="rating-filter"><span class="sr-only">Filter by CrossOver rating</span><select id="rating-filter"><option value="all">All CrossOver ratings</option><option value="recommended">Runs well or better</option><option value="playable">Some issues</option><option value="issues">Major issues or broken</option><option value="unknown">No rating yet</option></select></label>
+        <label class="sort-filter"><span class="sr-only">Sort games</span><select id="sort-order"><option value="rank">Sort: Chart rank</option><option value="stars">Sort: Best on Mac</option><option value="downloads">Sort: Most downloads</option>{{if eq .ListKind "top"}}<option value="week">Sort: Hot this week</option>{{end}}</select></label>
+      </div>
     </div>
     <section id="list-results" aria-label="{{.ListTitle}} results">
-      <div class="list-summary"><span data-results-count>{{len .Games}} games</span><span class="updated-line">{{.UpdatedText}}</span></div>
+      <div class="list-summary"><span data-results-count>{{len .Games}} games</span><span class="updated-line">{{.ListSummary}} · {{.UpdatedText}}</span></div>
       <article class="board full-list-board">
         <div class="table-heading"><span>#</span><span>Game</span><span>Downloads {{if eq .ListKind "top"}}· all time{{else}}· this week{{end}}</span><span>CrossOver · Mac</span></div>
         <ol class="board-list">
           {{range .Games}}
-          <li class="game-row" data-title="{{.Title}}" data-status="{{.Compat.Status}}">
+          <li class="game-row" data-title="{{.Title}}" data-genres="{{genreSearch .Genres}}" data-status="{{.Compat.Status}}" data-rank="{{.Rank}}" data-stars="{{.Compat.Stars}}" data-downloads="{{.Downloads}}" data-week="{{.Week}}">
             {{template "rank" .}}
             {{template "cover" .}}
             <div class="game-main">
               <a class="game-title" href="{{.URL}}" target="_blank" rel="noopener noreferrer">{{.Title}}</a>
-              <div class="game-meta">{{genres .Genres}}{{if .Year}}{{if .Genres}} · {{end}}{{.Year}}{{end}}{{if and (eq $.ListKind "trending") .Peak}}{{if or .Genres .Year}} · {{end}}Peak {{.Peak}}{{end}}</div>
+              <div class="game-meta">{{genres .Genres}}{{if .Year}}{{if .Genres}} · {{end}}{{.Year}}{{end}}{{if and (eq $.ListKind "top") .Size}}{{if or .Genres .Year}} · {{end}}{{.Size}}{{end}}{{if and (eq $.ListKind "trending") .Peak}}{{if or .Genres .Year}} · {{end}}Peak {{.Peak}}{{end}}{{if and (eq $.ListKind "trending") .Weeks}}{{if or .Genres .Year .Peak}} · {{end}}{{.Weeks}}w{{end}}{{if and (eq $.ListKind "trending") .SteamAgrees}} · Steam agrees{{end}}</div>
             </div>
-            <div class="game-numbers" title="{{.Downloads}} downloads"><span class="downloads">{{num .Downloads}}</span></div>
+            <div class="game-numbers" title="{{.Downloads}} downloads{{if and (eq $.ListKind "top") .Week}} ({{.Week}} this week){{end}}">
+              <span class="downloads">{{num .Downloads}}</span>
+              {{if and (eq $.ListKind "top") .Week}}<span class="downloads-label">+{{num .Week}}/wk</span>{{end}}
+            </div>
             {{template "compat" .Compat}}
           </li>
           {{else}}
           <li class="empty-row">No chart data yet.</li>
           {{end}}
         </ol>
-        <div class="filter-empty" hidden><h2>No games found</h2><p>Try another name or a different rating.</p><button type="button" class="btn btn-secondary" data-clear-filters>Clear filters</button></div>
+        <div class="filter-empty" hidden><h2>No games found</h2><p>Try another name, genre, or rating filter.</p><button type="button" class="btn btn-secondary" data-clear-filters>Clear filters</button></div>
       </article>
     </section>
     <p class="list-disclaimer">Ratings are for CrossOver on Mac. Select a badge to read its community report.</p>
